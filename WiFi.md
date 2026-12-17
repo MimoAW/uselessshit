@@ -16,7 +16,7 @@ Main options:
 
 -d/--bssid (target bssid, eg '-d 00:1A:2B:3C:4D:5E')
 
--w/--write (write to file, eg '-w Dump.csv')
+-w/--write (write to file, eg '-w Dump, no file extension)
 
 -b/--band (pick whole band instead of just channel, eg '--band bg' for 2.4GHz)
 
@@ -26,7 +26,7 @@ Main options:
 
 -r (read from file instead of network interface, eg '-r file.pcapng')
 
--N/-essid (target essid, eg '-N TestWiFi')
+-N/--essid (target essid, eg '-N TestWiFi')
 
 -M/--manufacturer (adds manufacturer column, eg '-M')
 
@@ -55,7 +55,7 @@ aireplay-ng <_options_> <_interface_>
 
 Main options:
 
--0/--deauth (deauth, eg '-0 5' to deauth 5 times, don't add a number after 0 for infinite)
+-0/--deauth (deauth, eg '-0 5' to deauth 5 times, put a 0 for infinite)
 
 -1/--fakeauth (attempts to associate, eg '-1 2' to authenticate with a 2 second delay)
 
@@ -64,6 +64,8 @@ Main options:
 -a (target bssid, eg '-a 00:1A:2B:3C:4D:5E')
 
 -e (target essid, eg '-e TestWiFi')
+
+-9/--test (tests if your card supports injection, eg '-9'
 
 #### Irrelevant or WEP (old)
 
@@ -78,8 +80,6 @@ Main options:
 -7/--cfrag
 
 -8/--migmode
-
--9/--test
 
 ### MDK4
 mdk4 <_interface_> <_attack mode_> <_options_>
@@ -113,7 +113,7 @@ mdk4 <_interface_> <_attack mode_> <_options_>
 Attack modes:
 
 
-a (authentication, eg 'd')
+a (authentication, eg 'a')
 
 
 Main options:

@@ -1,13 +1,13 @@
 # All of these are case sensitive 
 
 # Useful misc
-'airmon-ng check kill'
+airmon-ng check kill
 
-'airmon-ng start <_interface_>'
+airmon-ng start <_interface_>
 
 # Sniffing
 ## Aircrack
-'airodump-ng <_interface_> <_options_>'
+airodump-ng <_interface_> <_options_>
 
 
 Main options: 
@@ -41,7 +41,7 @@ Main options:
 -U/--uptime (displays AP uptime, eg '-U')
 
 ## TShark (Nerd)
-'tshark -i <_interface_> <_other options_>'
+tshark -i <_interface_> <_other options_>
 
 Don't use it enough and there are hundreds of suffixes, use wireshark or https://www.wireshark.org/docs/man-pages/tshark.html
 
@@ -50,7 +50,7 @@ Don't use it enough and there are hundreds of suffixes, use wireshark or https:/
 ## Deauth
 ### Aircrack
 #### SET YOUR CHANNEL FIRST
-'aireplay-ng <_options_> <_interface_>'
+aireplay-ng <_options_> <_interface_>
 
 
 Main options:
@@ -82,7 +82,7 @@ Main options:
 -9/--test
 
 ### MDK4
-'mdk4 <_interface_> <_attack mode_> <_options_>'
+mdk4 <_interface_> <_attack mode_> <_options_>
 
 Attack modes:
 
@@ -140,7 +140,11 @@ b (beacon flood, eg 'b')
 
 # Extra
 More will be added soon, refer to these, and try airgeddon, it doesn't need a tutorial.
+
 https://github.com/aircrack-ng/mdk4#attack-mode
+
 https://aircrack-ng.org/ (fuckin\' down right now)
+
 https://github.com/aircrack-ng/aircrack-ng/blob/master/README
+
 https://www.wireshark.org/docs/man-pages/tshark.html

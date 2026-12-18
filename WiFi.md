@@ -34,7 +34,7 @@ Main options:
 
 -W/--wps (adds WPS info column, eg '-W')
 
--s/--showack (ACK info, eg '-s')
+-A/--showack (ACK info, eg '-A')
 
 -o/--output (output format, eg '-o kismet')
 
